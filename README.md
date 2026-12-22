@@ -1,6 +1,10 @@
-# Telco Customer Churn Analysis (Python + SQL + Excel + Power BI)
+# Customer Churn Analysis (Python + SQL + Excel + Power BI)
 
+## Dashboard
 ![Power BI Dashboard](images/dashboard.png)
+
+## Business insights
+![Business Insights](images/insights.png)
 
 A data analysis project that finds **why customers leave a telecom company, who is most likely to leave, and how much revenue is at risk**. The data is cleaned in Python, analysed with 13 SQL queries, summarised in a formula-driven Excel dashboard and presented in an interactive Power BI dashboard.
 
